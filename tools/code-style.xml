@@ -1,0 +1,9 @@
+<code_scheme name="Splitfin" version="173">
+  <option name="RIGHT_MARGIN" value="100" />
+  <codeStyleSettings language="Python">
+    <indentOptions>
+      <option name="INDENT_SIZE" value="4" />
+      <option name="TAB_SIZE" value="4" />
+    </indentOptions>
+  </codeStyleSettings>
+</code_scheme>

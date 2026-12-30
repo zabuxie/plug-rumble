@@ -1,0 +1,85 @@
++ <PyCharm>/bin/format.sh -s <project>/tools/code-style.xml <project>/arena.py <project>/build.py <project>/tests/test_grid.py <project>/tests/prototype.py <project>/tests/scripts.py <project>/tests/a11y.py
+[0.010s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+PyCharm 2024.3.5, build PC-243.26053.29 Formatter
+2026-12-30 12:30:47,790 [  11081]   WARN - #c.i.s.ComponentManagerImpl - `preload=TRUE` must be used only for core services (service=com.intellij.cwm.plugin.users.BackendUserManager, plugin=com.jetbrains.codeWithMe)
+2026-12-30 12:30:47,790 [  11081]   WARN - #c.i.s.ComponentManagerImpl - `preload=TRUE` must be used only for core services (service=com.intellij.cwm.plugin.ports.CwmPortForwardingToolWindowManager, plugin=com.jetbrains.codeWithMe)
+2026-12-30 12:30:47,790 [  11081]   WARN - #c.i.s.ComponentManagerImpl - `preload=TRUE` must be used only for core services (service=com.intellij.cwm.plugin.following.FollowMeManagerService, plugin=com.jetbrains.codeWithMe)
+Formatting <project>/arena.py...2026-12-30 12:30:49,317 [  12608]   WARN - #c.i.w.i.i.WorkspaceModelCacheSerializer - Workspace model cache was not serialized
+com.intellij.platform.workspace.storage.metadata.exceptions.MissingTypeMetadataException: Metadata for the com.intellij.platform.workspace.jps.entities.SdkEntity was not collected. Please run the generator for the class com.intellij.platform.workspace.jps.entities.SdkEntity
+	at com.intellij.platform.workspace.storage.metadata.MetadataStorage.getMetadataByTypeFqn(apiCode.kt:32)
+	at com.intellij.platform.workspace.storage.metadata.resolver.TypeMetadataResolverImpl.resolveTypeMetadata(TypeMetadataResolver.kt:44)
+	at com.intellij.platform.workspace.storage.impl.serialization.CacheMetadata$MutableCacheMetadata.add(CacheMetadata.kt:87)
+	at com.intellij.platform.workspace.storage.impl.serialization.CacheMetadataKt.getCacheMetadata(CacheMetadata.kt:51)
+	at com.intellij.platform.workspace.storage.impl.serialization.EntityStorageSerializerImpl.serializeCache(EntityStorageSerializerImpl.kt:106)
+	at com.intellij.workspaceModel.ide.impl.WorkspaceModelCacheSerializer.saveCacheToFile$intellij_platform_ide_impl(WorkspaceModelCacheSerializer.kt:82)
+	at com.intellij.workspaceModel.ide.impl.WorkspaceModelCacheSerializer.saveCacheToFile$intellij_platform_ide_impl$default(WorkspaceModelCacheSerializer.kt:71)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl$doCacheSaving$2.invokeSuspend(GlobalWorkspaceModelCacheImpl.kt:81)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl$doCacheSaving$2.invoke(GlobalWorkspaceModelCacheImpl.kt)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl$doCacheSaving$2.invoke(GlobalWorkspaceModelCacheImpl.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:62)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:163)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl.doCacheSaving(GlobalWorkspaceModelCacheImpl.kt:79)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl.access$doCacheSaving(GlobalWorkspaceModelCacheImpl.kt:22)
+	at com.intellij.workspaceModel.ide.impl.GlobalWorkspaceModelCacheImpl$1$1$1.invokeSuspend(GlobalWorkspaceModelCacheImpl.kt:50)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:104)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:125)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:99)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:608)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:873)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:763)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:750)
+2026-12-30 12:30:50,665 [  13956]   WARN - com.github.benmanes.caffeine.cache.LocalAsyncCache - Exception thrown during asynchronous load
+java.util.concurrent.CompletionException: java.net.ConnectException: Connection refused
+	at com.github.benmanes.caffeine.cache.CacheLoader.lambda$asyncLoad$0(CacheLoader.java:107)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1491)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:2073)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2035)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.net.ConnectException: Connection refused
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:549)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1252)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1690)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614)
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307)
+	at com.intellij.util.io.HttpRequests.openConnection(HttpRequests.java:626)
+	at com.intellij.util.io.HttpRequests$RequestImpl.getConnection(HttpRequests.java:366)
+	at com.intellij.util.io.HttpRequests$RequestImpl.doReadBytes(HttpRequests.java:442)
+	at com.intellij.util.io.HttpRequests$RequestImpl.readString(HttpRequests.java:431)
+	at com.intellij.util.io.RequestBuilder.lambda$readString$5(RequestBuilder.java:85)
+	at com.intellij.util.io.HttpRequests.doProcess(HttpRequests.java:529)
+	at com.intellij.util.io.HttpRequests.process(HttpRequests.java:511)
+	at com.intellij.util.io.HttpRequests$RequestBuilderImpl.connect(HttpRequests.java:340)
+	at com.intellij.util.io.RequestBuilder.readString(RequestBuilder.java:85)
+	at com.intellij.util.io.RequestBuilder.readString(RequestBuilder.java:89)
+	at com.intellij.ide.RegionUrlMapper.doLoadMappingOrThrow(RegionUrlMapper.java:156)
+	at com.github.benmanes.caffeine.cache.CacheLoader.lambda$asyncLoad$0(CacheLoader.java:103)
+	... 7 more
+OK
+Formatting <project>/build.py...OK
+Formatting <project>/tests/test_grid.py...OK
+Formatting <project>/tests/prototype.py...OK
+Formatting <project>/tests/scripts.py...OK
+Formatting <project>/tests/a11y.py...OK
+
+6 file(s) scanned.
+6 file(s) formatted.

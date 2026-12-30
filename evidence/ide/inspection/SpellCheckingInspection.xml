@@ -1,0 +1,506 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>193</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'WDSA'</description>
+  <highlighted_element>WDSA</highlighted_element>
+  <language>TEXT</language>
+  <offset>57</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>195</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointerdown'</description>
+  <highlighted_element>onpointerdown</highlighted_element>
+  <language>TEXT</language>
+  <offset>4</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>200</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onlostpointercapture'</description>
+  <highlighted_element>onlostpointercapture</highlighted_element>
+  <language>TEXT</language>
+  <offset>4</offset>
+  <length>20</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>200</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointerup'</description>
+  <highlighted_element>onpointerup</highlighted_element>
+  <language>TEXT</language>
+  <offset>27</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>200</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointercancel'</description>
+  <highlighted_element>onpointercancel</highlighted_element>
+  <language>TEXT</language>
+  <offset>41</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>219</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointermove'</description>
+  <highlighted_element>onpointermove</highlighted_element>
+  <language>TEXT</language>
+  <offset>7</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>229</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'noopener'</description>
+  <highlighted_element>noopener</highlighted_element>
+  <language>TEXT</language>
+  <offset>33</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>236</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'oncancel'</description>
+  <highlighted_element>oncancel</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/play.js</file>
+  <line>244</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/play.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'visibilitychange'</description>
+  <highlighted_element>visibilitychange</highlighted_element>
+  <language>TEXT</language>
+  <offset>27</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_grid.py</file>
+  <line>13</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_grid.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'dest'</description>
+  <highlighted_element>dest</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/src/draw.js</file>
+  <line>122</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/draw.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'atan'</description>
+  <highlighted_element>atan</highlighted_element>
+  <language>TEXT</language>
+  <offset>53</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>1</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ffcb'</description>
+  <highlighted_element>ffcb</highlighted_element>
+  <language>TEXT</language>
+  <offset>60</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>1</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'cbff'</description>
+  <highlighted_element>cbff</highlighted_element>
+  <language>TEXT</language>
+  <offset>106</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>7</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'edbff'</description>
+  <highlighted_element>edbff</highlighted_element>
+  <language>TEXT</language>
+  <offset>35</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>7</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'adff'</description>
+  <highlighted_element>adff</highlighted_element>
+  <language>TEXT</language>
+  <offset>50</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>23</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ffcc'</description>
+  <highlighted_element>ffcc</highlighted_element>
+  <language>TEXT</language>
+  <offset>62</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>46</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'crosshair'</description>
+  <highlighted_element>crosshair</highlighted_element>
+  <language>TEXT</language>
+  <offset>87</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>91</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tbody'</description>
+  <highlighted_element>tbody</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/arena.css</file>
+  <line>169</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/arena.css" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'minmax'</description>
+  <highlighted_element>minmax</highlighted_element>
+  <language>TEXT</language>
+  <offset>36</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/src/scores.js</file>
+  <line>2</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/scores.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'plugrumble'</description>
+  <highlighted_element>plugrumble</highlighted_element>
+  <language>TEXT</language>
+  <offset>14</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/scores.js</file>
+  <line>35</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/scores.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'thead'</description>
+  <highlighted_element>thead</highlighted_element>
+  <language>TEXT</language>
+  <offset>17</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/scores.js</file>
+  <line>35</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/scores.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tbody'</description>
+  <highlighted_element>tbody</highlighted_element>
+  <language>TEXT</language>
+  <offset>129</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/booth.py</file>
+  <line>1</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'loopback'</description>
+  <highlighted_element>loopback</highlighted_element>
+  <language>Python</language>
+  <offset>44</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/booth.py</file>
+  <line>19</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth.py" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'nosniff'</description>
+  <highlighted_element>nosniff</highlighted_element>
+  <language>Python</language>
+  <offset>52</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>9</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'cbff'</description>
+  <highlighted_element>cbff</highlighted_element>
+  <language>HTML</language>
+  <offset>113</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>15</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'edbff'</description>
+  <highlighted_element>edbff</highlighted_element>
+  <language>HTML</language>
+  <offset>35</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>15</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'adff'</description>
+  <highlighted_element>adff</highlighted_element>
+  <language>HTML</language>
+  <offset>50</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>54</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'crosshair'</description>
+  <highlighted_element>crosshair</highlighted_element>
+  <language>HTML</language>
+  <offset>87</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>99</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tbody'</description>
+  <highlighted_element>tbody</highlighted_element>
+  <language>HTML</language>
+  <offset>0</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>177</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'minmax'</description>
+  <highlighted_element>minmax</highlighted_element>
+  <language>HTML</language>
+  <offset>36</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>567</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'atan'</description>
+  <highlighted_element>atan</highlighted_element>
+  <language>HTML</language>
+  <offset>53</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>804</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'WDSA'</description>
+  <highlighted_element>WDSA</highlighted_element>
+  <language>HTML</language>
+  <offset>57</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>806</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointerdown'</description>
+  <highlighted_element>onpointerdown</highlighted_element>
+  <language>HTML</language>
+  <offset>4</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>811</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onlostpointercapture'</description>
+  <highlighted_element>onlostpointercapture</highlighted_element>
+  <language>HTML</language>
+  <offset>4</offset>
+  <length>20</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>811</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointerup'</description>
+  <highlighted_element>onpointerup</highlighted_element>
+  <language>HTML</language>
+  <offset>27</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>811</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointercancel'</description>
+  <highlighted_element>onpointercancel</highlighted_element>
+  <language>HTML</language>
+  <offset>41</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>830</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'onpointermove'</description>
+  <highlighted_element>onpointermove</highlighted_element>
+  <language>HTML</language>
+  <offset>7</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>840</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'noopener'</description>
+  <highlighted_element>noopener</highlighted_element>
+  <language>HTML</language>
+  <offset>33</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>847</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'oncancel'</description>
+  <highlighted_element>oncancel</highlighted_element>
+  <language>HTML</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>855</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'visibilitychange'</description>
+  <highlighted_element>visibilitychange</highlighted_element>
+  <language>HTML</language>
+  <offset>27</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>863</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'plugrumble'</description>
+  <highlighted_element>plugrumble</highlighted_element>
+  <language>HTML</language>
+  <offset>14</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>896</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'thead'</description>
+  <highlighted_element>thead</highlighted_element>
+  <language>HTML</language>
+  <offset>17</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/index.html</file>
+  <line>896</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tbody'</description>
+  <highlighted_element>tbody</highlighted_element>
+  <language>HTML</language>
+  <offset>129</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/ide-check.sh</file>
+  <line>10</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/ide-check.sh" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'PYTHONPATH'</description>
+  <highlighted_element>PYTHONPATH</highlighted_element>
+  <language>Shell Script</language>
+  <offset>7</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/code-style.xml</file>
+  <line>1</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/code-style.xml" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Splitfin'</description>
+  <highlighted_element>Splitfin</highlighted_element>
+  <language>XML</language>
+  <offset>19</offset>
+  <length>8</length>
+</problem>
+</problems>

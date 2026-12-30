@@ -1,0 +1,51 @@
+--- <test-temp>/original.js	2026-12-30 12:18:00.552442914 +0000
++++ src/match.js	2026-12-30 12:18:20.626971963 +0000
+@@ -37,6 +37,7 @@
+     this.grid=[power(this.board,this.paint,0),power(this.board,this.paint,1)];
+     this.events=[];
+     this.t=0;
++    this.clash=null;
+   }
+   get end(){return this.t>=game.beats}
+   legal(side,cell){
+@@ -52,6 +53,7 @@
+     });
+     if(target[0]===target[1]||(target[0]===this.pos[1]&&target[1]===this.pos[0])){
+       this.events.push({type:'bump',cell:target[0]});
++      this.clash={target,until:this.t+10};
+     }else{
+       this.pos=target;
+     }
+@@ -78,14 +80,14 @@
+   }
+ }
+ // Shortest paths through empty and painted squares. A rival is a moving obstacle.
+-function paths(m,s){
++function paths(m,s,avoid=-1){
+   const queue=[m.pos[s]], index=new Array(count);
+   index[queue[0]]=[];
+   for(let k=0;k<queue.length;k++){
+     const from=queue[k];
+     for(let d=0;d<4;d++){
+-      const to=m.board.exits[from][d];
+-      if(!m.legal(s,to)||to===m.pos[1-s]||index[to])continue;
++      const to=m.board.exits[from][(d+2*s)%4];
++      if(!m.legal(s,to)||to===m.pos[1-s]||to===avoid||index[to])continue;
+       index[to]=index[from].concat(to);
+       queue.push(to);
+     }
+@@ -97,8 +99,12 @@
+   return path?.length?m.board.exits[m.pos[s]].indexOf(path[0]):-1;
+ }
+ function cpu(m,s,difficulty='club'){
+-  if(difficulty==='club'&&m.t%2===1 ||difficulty==='pro'&&m.t%5===4)return -1;
+-  const options=paths(m,s),b=m.board,foe=1-s;
++  const cadence={rookie:3,club:2,pro:1}[difficulty]||1;
++  if(m.t%cadence!==0 || difficulty==='pro'&&m.t%5===4)return -1;
++  // Re-evaluate a contested square after a short detour. Repeated direct retries
++  // would allow a player to pin the opponent at an empty lamp indefinitely.
++  const avoid=m.clash && m.t<m.clash.until?m.clash.target[s]:-1;
++  const options=paths(m,s,avoid),b=m.board,foe=1-s;
+   let best=-1,pick=-1;
+   for(const route of options){
+     if(!route?.length)continue;

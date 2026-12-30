@@ -1,0 +1,24 @@
+Chromium 151.0.7922.34 loopback http://127.0.0.1:8941/ offline file://<delivery>/Plug-Rumble.html
+PASS 3 rounds keys pair club wheel [120, 116]
+PASS 3 rounds keys pair club double [67, 117]
+PASS 3 rounds keys vs CPU club park [21, 246]
+PASS 3 rounds keys vs CPU club wheel [120, 116]
+PASS live score and finished table on a second page, reload, mode isolation and next day
+PASS 3 rounds touch vs CPU rookie wheel [83, 74]
+PASS 3 rounds touch vs CPU rookie double [107, 130]
+PASS 3 rounds touch pair club wheel [120, 116]
+PASS 3 rounds touch pair club double [67, 117]
+PASS airplane-mode file, two-finger play and rematches
+PASS buffered touch, 200 ms boundary, solo tile target, unranked pause and no-input match
+PASS 14 aborts with held keys, unattended reset, 10 consecutive finishes, tie order, top 8, corrupt and disabled storage
+PASS visible hittable controls 320 568
+PASS visible hittable controls 360 640
+PASS visible hittable controls 390 844
+PASS visible hittable controls 430 932
+PASS visible hittable controls 667 375
+PASS visible hittable controls 844 390
+PASS visible hittable controls 768 1024
+PASS visible hittable controls 1024 768
+PASS visible hittable controls 1366 768
+PASS visible hittable controls 1920 1080
+PASS no uncaught page errors or external requests

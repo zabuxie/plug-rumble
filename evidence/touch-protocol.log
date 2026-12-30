@@ -1,0 +1,4 @@
+touchStart [{'id': 1, 'x': 159.3046875, 'y': 618.5546875}] {'events': [['pointerdown', '', 3]], 'held': [[{'dir': 1, 'key': 3}], []], 'x': [28, 35]}
+touchStart [{'id': 1, 'x': 159.3046875, 'y': 618.5546875}, {'id': 2, 'x': 230.6484375, 'y': 618.5546875}] {'events': [['pointerdown', '', 4]], 'held': [[{'dir': 1, 'key': 3}], [{'dir': 3, 'key': 4}]], 'x': [29, 34]}
+touchEnd [{'id': 1, 'x': 159.3046875, 'y': 618.5546875}] {'events': [['pointerup', 'bright', 3], ['lostpointercapture', 'bright', 3]], 'held': [[], [{'dir': 3, 'key': 4}]], 'x': [29, 33]}
+touchEnd [] {'events': [['pointerup', 'rleft', 4], ['lostpointercapture', 'rleft', 4]], 'held': [[], []], 'x': [29, 33]}

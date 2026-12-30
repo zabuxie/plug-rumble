@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/booth.py</file>
+  <line>32</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth.py" />
+  <problem_class id="PyTypeCheckerInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Incorrect type</problem_class>
+  <description>Expected type '(Any, Any, ThreadingHTTPServer) -&gt; BaseRequestHandler' (matched generic type '(Any, Any, Self) -&gt; BaseRequestHandler'), got 'Type[Booth]' instead</description>
+  <highlighted_element>Booth</highlighted_element>
+  <language>Python</language>
+  <offset>38</offset>
+  <length>5</length>
+</problem>
+</problems>

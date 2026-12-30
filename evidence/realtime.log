@@ -1,0 +1,7 @@
+Chromium 151.0.7922.34 URL http://127.0.0.1:8941/ scripted DOM keyboard events, wall clock, mode 2 Players
+Play selected at 10.97 seconds
+Real browser timers and DOM keyboard events {'moves': 496, 'ms': 205.3000000002794}
+Elapsed 64.33 seconds including 4 seconds of ready notices
+Result Two players / Match #1 · #1 today /  / BLUE WINS! / 139 / – / 91 / Switchyard / 69 – 27 / High Line / 25 – 36 / The Pit / 45 – 28 /  / 26 cut by Blue / 31 by Red /  / REMATCH / MENU / Scores / Next players in 20s
+Capture <recording>.webm
+PASS actual elapsed match, scripted controls, result, score table, zeroed rematch, CPU tile clicks and menu

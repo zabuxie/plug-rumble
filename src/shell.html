@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff1d1">
+<meta name="description" content="Connect the lamps, cut rival wires and hold the lead. A 60-second offline circuit duel for one or two players.">
+<title>Plug Rumble • Circuit Duel</title>
+<style><!--arena.css--></style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <g id="letters" fill-rule="evenodd" stroke-linejoin="round">
+    <g transform="translate(84 10)">
+      <path d="M0 0H64L78 14V60L64 74H34V106H0ZM34 24V50H46V24Z M83 0H117V76H149V106H83Z M154 0H187V80H199V0H231V92L217 106H168L154 92Z M236 14L250 0H303L316 13V37H284V25H270V81H284V67H277V46H316V93L303 106H250L236 92Z"/>
+    </g>
+    <g transform="translate(0 124)">
+      <path d="M0 0H62L76 14V53L65 64L80 106H46L35 69H32V106H0ZM32 24V47H44V24Z M83 0H116V80H128V0H160V92L146 106H97L83 92Z M165 0H203L214 35L225 0H263V106H231V54L219 91H208L196 54V106H165Z M269 0H333L345 12V41L335 51L346 61V94L334 106H269ZM301 22V42H314V22ZM301 64V84H314V64Z M351 0H383V77H412V106H351Z M417 0H483V26H449V40H478V64H449V80H483V106H417Z"/>
+    </g>
+  </g>
+  <symbol id="word" viewBox="0 0 586 290">
+    <g transform="translate(68 26) skewX(-11)">
+      <use href="#letters" y="14" stroke="#151c36" stroke-width="25" fill="#151c36"/>
+      <use href="#letters" stroke="#151c36" stroke-width="24" fill="#151c36"/>
+      <use href="#letters" y="6" fill="#ef572d" stroke="#151c36" stroke-width="4"/>
+      <use href="#letters" fill="#ffcd32" stroke="#151c36" stroke-width="4"/>
+      <use href="#letters" fill="#fff8df" stroke="#151c36" stroke-width="4" clip-path="url(#upper)"/>
+      <path d="M89 16H141M173 16H194M244 16H267M293 16H309M346 16H379M6 130H58M90 130H110M171 130H196M233 130H256M275 130H325M357 130H376M423 130H475" stroke="#fff9e5" stroke-width="4"/>
+    </g>
+  </symbol>
+  <clipPath id="upper"><path d="M-6 -10H490V119H-6Z"/></clipPath>
+  <symbol id="fighter" viewBox="0 0 340 326">
+   <g fill="none" stroke="#151c36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M133 212Q75 249 36 202C-7 147 69 124 65 163C61 208 5 172 -9 142" stroke-width="19"/>
+    <path d="M133 212Q75 249 36 202C-7 147 69 124 65 163C61 208 5 172 -9 142" stroke="currentColor" stroke-width="7"/>
+    <path d="M118 226L89 243L76 279M190 221L211 256L241 260" stroke-width="26"/>
+    <path d="M118 226L89 243L76 279M190 221L211 256L241 260" stroke="#fff3cd" stroke-width="11"/>
+    <path d="M59 249L100 259Q109 276 96 300Q91 313 55 303L15 278Q12 254 38 253Z M209 253L245 227Q265 202 284 216Q304 248 263 273L228 283Z" fill="currentColor"/>
+    <path d="M19 278L58 295L95 297M231 275L270 257L292 235" stroke="#fff4de" stroke-width="8"/>
+    <g transform="rotate(-11 151 163)">
+     <path d="M81 82V29L90 20H103L107 27V85ZM177 74V20L186 11H198L203 18V75Z" fill="#fdc73b"/>
+     <path d="M91 35V51M187 27V46" stroke="#fff4d1"/>
+     <path d="M52 85Q52 61 77 61H191Q228 64 237 103V201Q237 230 200 243L104 254Q52 253 52 200Z" fill="currentColor"/>
+     <path d="M56 85Q80 63 105 72L100 241Q59 239 55 209Z" fill="#151c36" opacity=".26" stroke="none"/>
+     <rect x="85" y="64" width="165" height="175" rx="43" fill="currentColor"/>
+     <path d="M108 85Q117 74 139 75H196M103 92L101 98" stroke="#fff9dd" stroke-width="8"/>
+     <path d="M122 109Q180 100 237 108Q255 113 250 151Q247 179 225 183L132 187Q102 187 102 141Q102 115 122 109Z" fill="#151c36"/>
+     <path d="M130 126L176 146Q161 174 141 158Q131 150 130 126ZM238 123L212 145Q226 166 235 150Q239 143 238 123Z" fill="#fff9dc" stroke="none"/>
+     <path d="M115 195L114 206M131 197L131 211M147 197V208"/>
+     <path d="M171 201Q196 214 220 194Q213 219 194 219Q183 220 171 201Z" fill="#ffca35" stroke-width="5"/>
+     <path d="M56 110H72M56 126H72M56 142H72"/>
+    </g>
+    <path d="M91 202L57 229" stroke-width="31"/>
+    <path d="M90 200L57 228" stroke="#fff4d1" stroke-width="16"/>
+    <path d="M77 201Q88 179 68 172Q56 156 39 170Q18 169 17 196Q5 205 17 224Q30 240 50 227Q65 231 76 221L89 211Z" fill="currentColor"/>
+    <path d="M32 186L40 179M25 194L25 199" stroke="#fff4d1"/>
+    <path d="M208 204L264 183" stroke-width="29"/>
+    <path d="M208 204L264 183" stroke="#fff4d1" stroke-width="14"/>
+    <path d="M242 164L262 196L279 190L259 149Z" fill="#ffca35"/>
+    <path d="M258 163Q238 139 257 125Q258 105 278 108Q295 92 312 107Q336 106 330 137Q334 185 294 185Q267 188 258 163Z" fill="currentColor"/>
+    <path d="M264 123Q273 114 284 118M292 111L302 111" stroke="#fffae3" stroke-width="7"/>
+    <path d="M261 157Q276 156 282 143M313 123L315 144M298 124L299 144" stroke-width="5"/>
+   </g>
+  </symbol>
+  <symbol id="bolt" viewBox="0 0 60 80"><path fill="currentColor" stroke="#151c36" stroke-width="5" stroke-linejoin="round" d="M31 4H56L36 31H52L7 76L23 43H5Z"/></symbol>
+  <symbol id="cup" viewBox="0 0 32 32"><path d="M8 4H24V11Q24 21 16 22Q8 21 8 11ZM8 7H3Q2 15 9 16M24 7H29Q30 15 23 16M16 22V27M10 28H22" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 1L23 14H16V23H8V14H1Z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+<main>
+<section id="home" aria-label="Start a circuit duel">
+ <nav><button id="scores"><svg aria-hidden="true"><use href="#cup"/></svg>Scores</button><b>60-SECOND DUEL</b><button id="how">How to play</button></nav>
+ <div class="hero">
+  <h1><svg role="img" aria-label="Plug Rumble"><use href="#word"/></svg></h1>
+  <svg class="blue fighter" aria-hidden="true"><use href="#fighter"/></svg>
+  <svg class="red fighter" aria-hidden="true"><use href="#fighter"/></svg>
+  <svg class="spark" aria-hidden="true"><use href="#bolt"/></svg>
+ </div>
+ <p class="headline">Light the lamps. Cut their wires.</p>
+ <div class="actions"><button class="primary" id="solo">VS CPU</button><button class="primary paper" id="duo">2 Players</button></div>
+ <div class="choice" role="group" aria-label="Computer skill">
+  <button id="less" aria-label="Easier CPU">‹</button><span>CPU <strong id="skill" aria-live="polite">Rookie</strong></span><button id="more" aria-label="Harder CPU">›</button>
+ </div>
+</section>
+<section id="match" hidden aria-label="Circuit match">
+ <header><svg class="mini" role="img" aria-label="Plug Rumble"><use href="#word"/></svg>
+ <div class="clock"><div id="heat"></div><div id="map"></div><div class="meter"><i id="pulse"></i></div></div>
+ <div class="seconds"><span id="seconds">20</span>s</div>
+ <button id="pause" aria-label="Pause game">Ⅱ</button></header>
+ <div class="field">
+  <div class="station blue">
+   <div class="counter"><span id="bName">Blue</span><strong id="bScore">0</strong><b id="bRate">+0 /s</b></div>
+   <div id="bKeys" class="pad" role="group" aria-label="Blue controls"></div>
+  </div>
+  <div class="board"><canvas id="arena" role="img" aria-label="Nine by seven grid. Connect lamps to your colored edge. Cut enemy wires by crossing them."></canvas>
+   <div class="notice" id="signal"></div>
+  </div>
+  <div class="station red">
+   <div class="counter"><span id="rName">Red</span><strong id="rScore">0</strong><b id="rRate">+0 /s</b></div>
+   <div id="rKeys" class="pad" role="group" aria-label="Red controls"></div>
+   <div id="soloNote"><svg class="red" aria-hidden="true"><use href="#fighter"/></svg></div>
+  </div>
+ </div>
+ <div id="hint"></div>
+</section>
+<section id="result" aria-label="Final score" hidden>
+ <div class="recap">
+ <svg id="winner" class="blue" aria-hidden="true"><use href="#fighter"/></svg>
+ <div class="text"><p id="resultMode"></p><h2 id="verdict"></h2>
+ <div class="totals"><span id="totalB"></span><span>–</span><span id="totalR"></span></div>
+ <div id="rounds"></div><p id="insight"></p></div>
+ </div>
+ <div class="actions"><button class="primary" id="again">Rematch</button><button class="primary paper" id="quit">Menu</button></div>
+ <footer><button id="showTable">Scores</button><span id="reset"></span></footer>
+</section>
+<section id="wall" aria-label="Booth display" hidden>
+ <svg class="wallLogo" role="img" aria-label="Plug Rumble"><use href="#word"/></svg>
+ <h2 id="live"></h2><p id="wallMode"></p><div id="wallRank"></div>
+</section>
+</main>
+<dialog id="help" aria-labelledby="howTitle">
+ <button class="exit" aria-label="Close instructions">×</button>
+ <h2 id="howTitle">How to play</h2>
+ <div class="demo"><canvas id="sample" width="630" height="204" aria-label="Example of connected blue and red wires"></canvas></div>
+ <p><b>Move to lay wire.</b> Blue uses WASD. Red uses the arrow keys. On touch, hold a direction. Solo players can also tap a destination.</p>
+ <p><b>Keep lamps connected to your edge.</b> Each scores every second. Lamp 2 scores double. A second path can save your circuit.</p>
+ <p><b>Step on a rival wire to cut it.</b> Dim wires need reconnecting. If you both enter the same square, you bounce.</p>
+ <small>Three 20-second boards. Highest total wins.</small>
+ <button class="primary" id="ready">VS CPU</button>
+</dialog>
+<dialog id="ranking" aria-labelledby="rankTitle">
+ <button class="exit" aria-label="Close scores">×</button>
+ <h2 id="rankTitle">Scores</h2>
+ <button id="category" class="switch"></button>
+ <div id="rankList"></div><small id="storeNote"></small>
+ <button id="display" class="switch">Open second display ↗</button>
+</dialog>
+<dialog id="break" aria-labelledby="pauseTitle">
+ <h2 id="pauseTitle">Paused</h2><p id="pauseText"></p>
+ <div class="actions"><button id="resume" class="primary">Resume</button><button id="end" class="primary paper">End match</button></div>
+</dialog>
+<script>
+'use strict';
+<!--engine-->
+<!--draw.js-->
+<!--play.js-->
+<!--scores.js-->
+boot();
+</script>
+</body>
+</html>

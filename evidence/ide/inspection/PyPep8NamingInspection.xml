@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/booth.py</file>
+  <line>10</line>
+  <module>Plug-Rumble</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth.py" />
+  <problem_class id="PyPep8NamingInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">PEP 8 naming convention violation</problem_class>
+  <description>Function name should be lowercase</description>
+  <highlighted_element>do_GET</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>6</length>
+</problem>
+</problems>

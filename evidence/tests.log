@@ -1,0 +1,9 @@
+test_each_lamp_has_a_backup_feed (tests.test_grid.BoardTests.test_each_lamp_has_a_backup_feed) ... ok
+test_fair_reach_and_five_lamps (tests.test_grid.BoardTests.test_fair_reach_and_five_lamps) ... ok
+test_no_blank_cells_with_only_one_exit (tests.test_grid.BoardTests.test_no_blank_cells_with_only_one_exit) ... ok
+test_computer_can_break_a_standoff (tests.test_grid.OpponentTests.test_computer_can_break_a_standoff) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.612s
+
+OK
